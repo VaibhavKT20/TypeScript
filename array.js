@@ -1,0 +1,10 @@
+var superHeros = [];
+superHeros.push("spiderman");
+console.log(superHeros);
+var heroPower = [];
+heroPower.push(10);
+console.log(heroPower);
+var heroPower1 = [];
+var allUsers = [];
+allUsers.push({ name: "", isActive: true });
+console.log(allUsers);
