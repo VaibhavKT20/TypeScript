@@ -4,7 +4,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 function getHero() {
     return "thor";
 }
-var hero = getHero();
+let hero = getHero();
 console.log(hero);
 // Add two numbers
 function addTwo(num) {
@@ -18,25 +18,24 @@ function getUpper(val) {
 console.log(getUpper("hello"));
 // Signup user function
 function signupUser(name, email, password, isPaid) {
-    return "".concat(name, ", ").concat(email, ", ").concat(password, ", ").concat(isPaid);
+    return `${name}, ${email}, ${password}, ${isPaid}`;
 }
 console.log(signupUser("lorem", "lorem@example.com", "loremipsum123", true));
 // Login user with default parameter
-var loginUser = function (name, email, isPaid) {
-    if (isPaid === void 0) { isPaid = false; }
+let loginUser = (name, email, isPaid = false) => {
     console.log(name, email, isPaid);
 };
 loginUser("h", "h@h.com");
 // Arrow function example
-var getHello = function (s) {
-    return "Hello ".concat(s);
+const getHello = (s) => {
+    return `Hello ${s}`;
 };
 console.log(getHello("Vaibhav"));
 // Array and map
-var heros = ["thor", "spiderman", "ironman"];
-heros.map(function (hero) {
-    console.log("Hero is ".concat(hero));
-    return "hero is ".concat(hero);
+const heros = ["thor", "spiderman", "ironman"];
+heros.map((hero) => {
+    console.log(`Hero is ${hero}`);
+    return `hero is ${hero}`;
 });
 // Function with void
 function consoleError(errmsg) {
@@ -53,3 +52,4 @@ function handleError(errmsg) {
     }
 }
 handleError("Something went wrong");
+//# sourceMappingURL=functions.js.map
