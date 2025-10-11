@@ -160,6 +160,41 @@
 // something("h")
 
 
+//Intersection Type
+
+// type User = {
+//   name: string;
+//   email: string;
+// };
+
+// type Admin = User & {
+//   getDetails(user: string): void;
+// };
+
+// function something(a: Admin) {
+//   a.getDetails(a.name);
+
+//   return `${a.email}, ${a.name}`;
+// }
+
+// const admin: Admin = {
+//   name: "Vaibhav",
+//   email: "v@v.com",
+//   getDetails(user: string) {
+//     console.log(`Details for ${user}`);
+//   }
+// };
+
+// console.log(something(admin));
+
+// let a:string | null //union
+// let b:string & null //intersection
+
+
+
+
+
+
 
 
 
