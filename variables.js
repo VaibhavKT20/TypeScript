@@ -61,4 +61,3 @@ function handleError(errmsg) {
     }
 }
 handleError("Something went wrong");
-//# sourceMappingURL=variables.js.map

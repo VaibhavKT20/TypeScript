@@ -10,4 +10,3 @@ const heroPower1 = [];
 const allUsers = [];
 allUsers.push({ name: "", isActive: true });
 console.log(allUsers);
-//# sourceMappingURL=array.js.map

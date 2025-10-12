@@ -12,4 +12,3 @@ let myUser = {
     isActive: false
 };
 myUser.email = "v@gmail.com";
-//# sourceMappingURL=objects.js.map

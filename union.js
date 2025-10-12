@@ -1,7 +1,9 @@
-var score = 33;
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+let score = 33;
 score = 44;
 score = "55";
-var vaibhav = { name: "vaibahv", id: 33 };
+let vaibhav = { name: "vaibahv", id: 33 };
 vaibhav = { username: "vk", id: 33 };
 // function getDBId(id:number|string){
 //     //making some api calls
@@ -15,9 +17,9 @@ function getDBId(id) {
     }
 }
 //array
-var data = [1, 2, 3];
-var data2 = ["1", "2", "3"];
-var data3 = ["1", "2", "3", 4, true]; //use any[] instead
-var pi = 3.14;
-var seatAllotment;
+const data = [1, 2, 3];
+const data2 = ["1", "2", "3"];
+const data3 = ["1", "2", "3", 4, true]; //use any[] instead
+let pi = 3.14;
+let seatAllotment;
 // seatAllotment="crew"

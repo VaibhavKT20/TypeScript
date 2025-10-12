@@ -52,4 +52,3 @@ function handleError(errmsg) {
     }
 }
 handleError("Something went wrong");
-//# sourceMappingURL=functions.js.map
